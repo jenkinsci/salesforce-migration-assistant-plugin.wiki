@@ -16,6 +16,3 @@ the job's workspace directory for that build, under ``/sma``.
 
 This plugin supports v34.0 of the Salesforce Metadata API. As such, there is not currently any support for Lightning
 Components deployment. Any aura definition bundles will be ignored by this plugin.
-
-### Licensing
-This software is licensed under the terms you may find in the file name "LICENSE.txt" in the source repository.
