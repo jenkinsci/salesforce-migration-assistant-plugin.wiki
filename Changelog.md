@@ -1,6 +1,9 @@
 
 ### Changelog
 
+#### -> 2.1.3
+* Fix issues with ghprb support.
+
 #### -> 2.1.2
 * Prepare repository for jenkins-ci hosting.
 
