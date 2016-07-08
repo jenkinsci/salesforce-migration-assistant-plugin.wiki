@@ -1,6 +1,3 @@
-
-### Changelog
-
 #### -> 2.1.3
 * Fix issues with ghprb support.
 
