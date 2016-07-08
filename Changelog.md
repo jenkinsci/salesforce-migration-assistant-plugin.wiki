@@ -1,3 +1,6 @@
+#### -> 2.2.0
+* Refactor Pull Request support to be less dependent on third party plugins.
+
 #### -> 2.1.3
 * Fix issues with ghprb support.
 
