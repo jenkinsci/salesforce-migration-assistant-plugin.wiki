@@ -20,6 +20,7 @@
         * Support for Sandbox and Production orgs only.
     * Check whether you want SMA validate this build only.
     * Select the TestLevel that you would like the deployment to be set at.
+    * If you are building a Pull Request, enter the name of the branch that is set as the base branch in the PR.
 
 ### Parameterized Builds
 If you would like to manually override some of the aspects of builds, particularly on manual builds, you can set them via
