@@ -1,3 +1,7 @@
+#### -> 2.2.2
+* Fix issue where production deployments that did not contain Apex components would fail. [[Issue #5](https://github.com/jenkinsci/salesforce-migration-assistant-plugin/issues/5)]
+* Fix issue with saving System Configuration with empty Proxy Port setting. [[JENKINS-36949](https://issues.jenkins-ci.org/browse/JENKINS-36949)]
+
 #### -> 2.2.1
 * Remove unnecessary plugin dependencies.
 
